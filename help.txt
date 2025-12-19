@@ -1,0 +1,5 @@
+//Dans terminal cmd
+1.
+cd //chemin absolu du fichier
+2.
+python -m streamlit run main.py
